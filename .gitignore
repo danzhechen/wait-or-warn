@@ -8,3 +8,30 @@ __pycache__/
 /outputs/
 *.zip
 *.tar.gz
+
+# Keep local recordings, manifests, credentials and recording-derived figures private.
+*.npz
+*.csv
+*.bag
+*.mcap
+*.h5
+*.hdf5
+*.mp4
+*.mov
+*.pem
+*.key
+*.tgz
+# Manuscript and lab figures are kept outside the code release.
+/final-report/
+*.pdf
+*.png
+
+# The release includes these reviewed simulation arrays and evaluation tables.
+!/data/screw_leg/development.npz
+!/data/screw_leg/development_windows.npz
+!/data/screw_leg/development_attempts.csv
+!/data/screw_leg/fresh.npz
+!/data/screw_leg/fresh_windows.npz
+!/data/screw_leg/fresh_attempts.csv
+!/data/screw_leg/weights.npz
+!/data/pusht/episode_errors.csv
